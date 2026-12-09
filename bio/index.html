@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheepy Rosalia</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../theme.css">
+    <link rel="icon" type="image/png" href="../images/sheep.png">
+  </head>
+
+  <body>
+    
+    <div id="panel">
+      <button type="button" id="menuButton">≡</button>
+      <div id="sideMenu">
+        <hr>
+        <button type="button" id="changeColor">Toggle Lightmode</button>
+        <hr>
+        <div id="navigation">
+          <a href="#about">About me</a>
+          <a href="#interests">Interests</a>
+          <a href="#links">Links</a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section id="about" class="section">
+        <h1>Who I am:</h1>
+        <p>My name is <b>Rosalia</b></p>
+        <p>I speak English, Polish, and a little German</p>
+        <p>Pronouns: She/Her</p>
+        <p id="queer">I'm <a href="https://lgbtqia.fandom.com/wiki/Transgender" class="Trans" target="_blank" rel="noopener noreferrer">Trans</a>, 
+          <a href="https://lgbtqia.fandom.com/wiki/Lesbian" class="Lesbian" target="blank" rel="noopener noreferrer">Lesbian</a>, and 
+          <a href="https://lgbtqia.fandom.com/wiki/Aromantic_asexual" class="Aroace" target="_blank" rel="noopener noreferrer">AroAce</a>
+        </p>
+        <img src="../images/TransLesbianAroace.png" alt="Trans, Lesbian, and Aroace flags joined together." id="TransLesbianAroace">
+        <p>List of suffering:</p>
+        <ul>
+          <li>Chronic illnesses</li>
+          <li>Neurodivergence</li>
+        </ul>
+      </section>
+
+      <section id="interests" class="section">
+        <h1>My Interests:</h1>
+        <div id="interestsLists">
+          <div class="interestBox" id="musicBox">
+            <h2>Music</h2>
+            <ul>
+              <li>Nirvana</li>
+              <li>Slipknot</li>
+              <li>Deftones</li>
+              <li>System of a Down</li>
+              <li>Korn</li>
+              <li>Radiohead</li>
+              <li>Pastel Ghost</li>
+              <li>Crystal Castles</li>
+              <li>TV Girl</li>
+              <li>Mac DeMarco</li>
+              <li>Arctic Monkeys</li>
+              <li>Cigarettes After Sex</li>
+              <li>The Smiths</li>
+            </ul>
+          </div>
+          <div class="interestBox">
+            <h2>Movies</h2>
+            <ul>
+              <li>Fred 3: Camp Fred</li>
+              <li>The Princess Bride</li>
+              <li>500 Days of Summer</li>
+              <li>Edward Scissorhands</li>
+              <li>The Perks of Being A Wallflower</li>
+            </ul>
+          </div>
+          <div class="interestBox">
+            <h2>Games</h2>
+            <ul>
+              <li>Terraria</li>
+              <li>BTD 6</li>
+              <li>Celeste</li>
+              <li>Cyberpunk 2077</li>
+              <li>Roblox</li>
+            </ul>
+          </div>
+          <div class="interestBox">
+            <h2>Programming</h2>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JavaScript</li>
+              <li>PHP</li>
+              <li>Github Pages</li>
+            </ul>
+          </div>
+          <div class="interestBox">
+            <h2>Anime/Manga</h2>
+            <ul>
+              <li>Girls' Last Tour</li>
+            </ul>
+          </div>
+          <div class="interestBox">
+            <h2>Misc.</h2>
+            <ul>
+              <li>SHEEP</li>
+              <li>Germanic Language</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="links" class="section">
+        <h1>Links:</h1>
+        <div id="linksBox">
+          <a href="https://en.pronouns.page/@SheepyRosalia" title="Pronouns Page" target="_blank" rel="noopener noreferrer">
+            <img src="../images/pronounsPage.png" width="100px" class="linkImage">
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+        
+    </footer>
+
+
+    <script>
+      const body = document.body
+      const colorButton = document.getElementById("changeColor")
+      const menuButton = document.getElementById("menuButton")
+      const panel = document.getElementById("panel")
+      colorButton.onclick = function(){
+        body.classList.toggle("lightMode")
+      }
+        menuButton.onclick = function(){
+          panel.classList.toggle("open");
+        }
+      
+    </script>
+  </body>
+</html>
