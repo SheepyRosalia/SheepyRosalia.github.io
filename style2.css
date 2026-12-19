@@ -1,0 +1,17 @@
+a {
+    color:white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+div.landingLink {
+    width: 45%;
+}
+a:hover img.linkImage{
+    box-shadow: 5px 5px white;
+    transition: 0.2s;
+    border-radius: 60px;
+    transform: scale(1.1)
+}
